@@ -537,7 +537,7 @@ authConfig:
         3: <li>新しく作成したアプリの "App ID"、"Client ID"、"Client Secret"、"Private Key" をコピーして、下のフィールドに貼り付けます</li>
     host:
       label: GitHub Enterprise ホスト
-      placeholder: 例: github.mycompany.example
+      placeholder: '例: github.mycompany.example'
     target:
       label: 使用する GitHub のバージョンを選択してください
       private: GitHub Enterprise のプライベートインストール
@@ -571,7 +571,7 @@ authConfig:
         2: <li>新しく作成した OAuth アプリのクライアント ID とクライアントシークレットをコピーして、下のフィールドに貼り付けます</li>
     host:
       label: GitHub Enterprise ホスト
-      placeholder: 例: github.mycompany.example
+      placeholder: '例: github.mycompany.example'
     target:
       label: 使用する GitHub のバージョンを選択してください
       private: GitHub Enterprise のプライベートインストール
@@ -624,7 +624,7 @@ authConfig:
     openldap: OpenLDAP サーバーを構成する
     defaultLoginDomain:
       label: デフォルトのログインドメイン
-      placeholder: 例: mycompany
+      placeholder: '例: mycompany'
       hint: ユーザーがドメインを指定せずにログインした場合、このドメインが使用されます。
     cert: 証明書
     disabledStatusBitmask: 無効ステータスビットマスク (Disabled Status Bitmask)
@@ -636,7 +636,7 @@ authConfig:
       placeholder: 'ou=groups,dc=mycompany,dc=com'
     hostname:
       label: ホスト名/IP
-      placeholder: 例: server1,server2
+      placeholder: '例: server1,server2'
       hint: 複数のサーバーをカンマ区切りのリストで指定できます
     loginAttribute: ログイン属性
     nameAttribute: 名前属性
@@ -1102,7 +1102,7 @@ backupRestoreOperator:
     options:
       disabled: 1回限りのバックアップ
       enabled: 定期的なバックアップ
-    placeholder: 例: @midnight または 0 0 * * *
+    placeholder: '例: @midnight または 0 0 * * *'
   storageSource:
     configureS3: S3 互換オブジェクトストアを使用
     useBackup: バックアップ CR で指定された S3 の場所を使用
@@ -1119,7 +1119,7 @@ catalog:
       readme: チャートの README
       resources:
         label: リソース
-        busy: {app} のインストールが完了すると、関連リソースが表示されます。
+        busy: "{app} のインストールが完了すると、関連リソースが表示されます。"
       values: Values YAML
     upgrade:
       uncertainUpgradeWarningTooltip: アップグレードが可能かどうかを判断できません（このアプリケーションのデプロイに使用されたリポジトリとチャートを特定できません）
@@ -1130,7 +1130,7 @@ catalog:
       custom:
         checkBoxLabel: Rancher システムコンテナイメージ用のコンテナレジストリ
         inputLabel: コンテナレジストリ
-        placeholder: レジストリのドメインとポート（例: registry.io:5000）
+        placeholder: 'レジストリのドメインとポート（例: registry.io:5000）'
     header:
       charts: チャート
     info:
@@ -1212,7 +1212,7 @@ catalog:
     resetFilters:
       title: すべてのフィルターをクリア
     sort:
-      prefix: 並べ替え:
+      prefix: '並べ替え:'
       recommended: おすすめ
       lastUpdatedDesc: 最終更新日
       alphaAscending: チャート名 (A → Z)
@@ -1295,7 +1295,7 @@ catalog:
       atomic: アトミック (失敗時にロールバック)
       description:
         label: 説明
-        placeholder: 例: Helm コマンドの目的
+        placeholder: '例: Helm コマンドの目的'
       cleanupOnFail: 失敗時にリソースを削除
       crds: カスタムリソース定義 (CRD) を適用
       dryRun: ドライラン (実行せず確認のみ)
@@ -1386,11 +1386,11 @@ catalog:
     all: すべて
     gitBranch:
       label: Git ブランチ
-      placeholder: 例: master
+      placeholder: '例: master'
       defaultMessage: 空欄の場合は "master" がデフォルトになります
     gitRepo:
       label: Git リポジトリ URL
-      placeholder: 例: https://github.com/your-company/charts.git
+      placeholder: '例: https://github.com/your-company/charts.git'
     name:
       rancher-charts: '{vendor}'
       rancher-partner-charts: パートナー
@@ -1414,25 +1414,25 @@ catalog:
       label: ターゲット
     url:
       label: インデックス URL
-      placeholder: 例: https://charts.rancher.io
+      placeholder: '例: https://charts.rancher.io'
     oci:
       urlLabel: OCI リポジトリホスト URL
-      placeholder: 例: oci://<registry-host>/<namespace>/<chart-name>:<tag>
+      placeholder: '例: oci://<registry-host>/<namespace>/<chart-name>:<tag>'
       warning: OCI URL は Helm チャートのみをターゲットにする必要があります。
-      info: 多くのチャートを含む大規模なリポジトリの場合、特定のネームスペースやチャートをターゲットにすることでパフォーマンスを向上させることができます（例: oci://<registry-host>/<namespace> または oci://<registry-host>/<namespace>/<chart-name>）。
+      info: '多くのチャートを含む大規模なリポジトリの場合、特定のネームスペースやチャートをターゲットにすることでパフォーマンスを向上させることができます（例: oci://<registry-host>/<namespace> または oci://<registry-host>/<namespace>/<chart-name>）。'
       skipTlsVerifications: TLS 検証をスキップ
       insecurePlainHttp: セキュアでないプレーンな HTTP を許可
       exponentialBackOff:
         label: 指数バックオフ (Exponential Back Off)
         minWait:
           label: 最小待機時間
-          placeholder: デフォルト: 1
+          placeholder: 'デフォルト: 1'
         maxWait:
           label: 最大待機時間
-          placeholder: デフォルト: 5
+          placeholder: 'デフォルト: 5'
         maxRetries:
           label: 最大再試行回数
-          placeholder: デフォルト: 5
+          placeholder: 'デフォルト: 5'
     refreshInterval:
       label: 更新間隔
       placeholder: "デフォルト: {hours} 時間"
@@ -1811,21 +1811,21 @@ cluster:
       step4: "登録 URL"
     machinePool:
       cpu:
-        placeholder: 例: 2
+        placeholder: '例: 2'
       memory:
-        placeholder: 例: 4
+        placeholder: '例: 4'
       reservedMemory:
-        placeholder: 例: 256
+        placeholder: '例: 256'
       disk:
-        placeholder: 例: 4
+        placeholder: '例: 4'
       namespace:
-        placeholder: 例: default
+        placeholder: '例: default'
       image:
         placeholder: イメージを選択してください
       network:
         placeholder: ネットワークを選択してください
       sshUser:
-        placeholder: 例: ubuntu
+        placeholder: '例: ubuntu'
         toolTip: 選択した OS イメージでログインするための SSH ユーザー。
     kubeconfigSecret:
         nameRequired: クラスター名は必須です。
@@ -2010,15 +2010,15 @@ cluster:
         transport:
           label: OVF 環境トランスポート
           tooltip: com.vmware.guestInfo または iso
-          placeholder: 例: com.vmware.guestInfo
+          placeholder: '例: com.vmware.guestInfo'
         protocol:
           label: vApp IP プロトコル
           tooltip: IPv4 または IPv6
-          placeholder: 例: IPv4
+          placeholder: '例: IPv4'
         allocation:
           label: vApp IP 割り当てポリシー
           tooltip: dhcp, fixed, transient, または fixedAllocated
-          placeholder: 例: fixedAllocated
+          placeholder: '例: fixedAllocated'
         properties:
           label: vApp プロパティ
           add: プロパティを追加
@@ -2908,12 +2908,12 @@ drainNode:
   gracePeriod:
     title: Pod が自身を終了するための猶予期間
     default: 各 Pod のデフォルトに従う
-    placeholder: 例: 30
+    placeholder: '例: 30'
     custom: "デフォルトを無視して各 Pod に指定する:"
   timeout:
     title: "ドレインタイムアウト"
     default: 成功するまで無期限に試行
-    placeholder: 例: 60
+    placeholder: '例: 60'
     custom: "次で諦める:"
 
 dynamicContent:
@@ -3055,7 +3055,7 @@ fleet:
     learnMore: 詳細はこちら
     learnMoreLink: https://fleet.rancher.io
     noApplications: "ワークスペース内にアプリバンドルがありません"
-    getStarted: はじめる
+    getStarted: クイックスタート
     workspace: ワークスペース
     expand: 展開
     collapse: 折りたたむ
@@ -3214,7 +3214,7 @@ fleet:
       description1: デフォルトではルートフォルダが使用されます。Fleet はすべてのフォルダとサブフォルダを再帰的にスキャンして fleet.yaml ファイルを探します。
       description2: 複数の異なるディレクトリを指定できます。また、サブパスを追加して異なる YAML 構成ファイルのパスを指定することもできます。
       ariaLabel: Git リポジトリのパスを入力
-      placeholder: 例: /directory/in/your/repo
+      placeholder: '例: /directory/in/your/repo'
       addLabel: パスを追加
       enableBundles: 構成ファイルのサブパスを手動で指定する（Fleet は fleet.yaml を探すためのサブフォルダの再帰スキャンを行いません）
       subpaths:
@@ -3224,12 +3224,12 @@ fleet:
           base: サブパス
           options: Fleet YAML ファイル (任意)
         placeholders:
-          key: 例: dev
-          value: 例: kustomize.yaml
+          key: '例: dev'
+          value: '例: kustomize.yaml'
     repo:
       title: ソース
       label: リポジトリ URL
-      placeholder: 例: https://github.com/rancher/fleet-examples.git または git@github.com:rancher/fleet-examples.git
+      placeholder: '例: https://github.com/rancher/fleet-examples.git または git@github.com:rancher/fleet-examples.git'
       addRepo: リポジトリを追加
       noRepos: リポジトリが追加されていません
       noWorkspaces: ワークスペースがありません
@@ -3282,9 +3282,9 @@ fleet:
       branch: ブランチ
       revision: リビジョン
       branchLabel: ブランチ名
-      branchPlaceholder: 例: master
+      branchPlaceholder: '例: master'
       revisionLabel: タグまたはコミットハッシュ
-      revisionPlaceholder: 例: v1.0.0
+      revisionPlaceholder: '例: v1.0.0'
     serviceAccount:
       label: サービスアカウント名
       placeholder: "任意: ターゲットクラスター内のサービスアカウントを使用"
@@ -3375,18 +3375,18 @@ fleet:
         oci: OCI レジストリ
       tarball:
         label: 絶対パス URL
-        placeholder: 例: https://example.com/charts/my-chart-1.2.3.tgz
+        placeholder: '例: https://example.com/charts/my-chart-1.2.3.tgz'
       repo:
         repo:
           label: リポジトリ URL
-          placeholder: 例: https://foo.bar/baz
+          placeholder: '例: https://foo.bar/baz'
         chart:
           label: チャート
           placeholder: リポジトリ内のチャート名へのパス
       oci:
         chart:
           label: OCI レジストリ URL
-          placeholder: 例: oci://foo.bar/baz
+          placeholder: '例: oci://foo.bar/baz'
       version:
         label: バージョン
         placeholder: チャートのバージョン
@@ -3454,7 +3454,7 @@ fleet:
         label: ポーリング間隔
         tooltip: ポーリング間隔は、リポジトリへのプッシュから Fleet が反応するまでの時間です。
         minimumValueWarning: 推奨される最小ポーリング間隔は 15 秒です。大量のリソースを含む Helm 操作でのパフォーマンスの問題を避けるため、この値を大きくすることを検討してください。
-        versionTooltip: バージョンが有効なセマンティックバージョニング制約（例: 2.x.x, < 1.0）である場合にのみ、ポーリングを有効にできます。
+        versionTooltip: 'バージョンが有効なセマンティックバージョニング制約（例: 2.x.x, < 1.0）である場合にのみ、ポーリングを有効にできます。'
     tls:
       insecure: すべての証明書を許可する (セキュアでない)
     auth:
@@ -3639,7 +3639,7 @@ hpa:
   metricIdentifier:
     name:
       label: メトリクス名
-      placeholder: 例: packets-per-second
+      placeholder: '例: packets-per-second'
     selector:
       header: メトリクスセレクター
       label: セレクターを追加
@@ -3667,13 +3667,13 @@ hpa:
   objectReference:
     api:
       label: 参照 API バージョン
-      placeholder: 例: apps/v1beta1
+      placeholder: '例: apps/v1beta1'
     kind:
       label: 参照の種類 (Kind)
-      placeholder: 例: Deployment
+      placeholder: '例: Deployment'
     name:
       label: 参照名
-      placeholder: 例: php-apache
+      placeholder: '例: php-apache'
   scaleDownRules:
     label: スケールダウンの挙動
     enable: スケールダウンの挙動を構成する
@@ -3776,19 +3776,19 @@ auditPolicy:
     requestURI:
       title: リクエスト URI
       label: リクエスト URI
-      placeholder: 例: /foo/.*
+      placeholder: '例: /foo/.*'
   additionalRedactions:
     title: 追加の秘匿設定 (Redactions)
     headers:
       title: ヘッダー
       label: ヘッダー
-      placeholder: 例: Cache.*
+      placeholder: '例: Cache.*'
       add: ヘッダーを追加
     paths:
       title: パス
       label: パス
       tooltip: パス設定は、JSON パス式に基づいてリクエストおよびレスポンスのボディから情報を秘匿（マスク）します。
-      placeholder: 例: $.gitCommit
+      placeholder: '例: $.gitCommit'
       add: パスを追加
   error:
       enableOrDisable: "{flag, select, enable {{id} の有効化中にエラーが発生しました} disable {{id} の無効化中にエラーが発生しました} other {エラー - {id}}}"
@@ -3807,7 +3807,7 @@ ingress:
       hosts: ホスト
     host:
       label: ホスト
-      placeholder: 例: example.com
+      placeholder: '例: example.com'
     label: 証明書
     removeHost: 削除
   defaultBackend:
@@ -3815,7 +3815,7 @@ ingress:
     noServiceSelected: デフォルトバックエンドが構成されていません。
     port:
       label: ポート
-      placeholder: 例: 80 または http
+      placeholder: '例: 80 または http'
       notInt: ポートは整数で入力してください
       required: ポートは必須です
     targetService:
@@ -4747,12 +4747,12 @@ monitoringReceiver:
       label: なし
     bearerToken:
       label: ベアラートークン
-      placeholder: 例: secret-token
+      placeholder: '例: secret-token'
     basicAuth:
       label: 基本認証
     bearerTokenFile:
       label: ベアラートークンファイル
-      placeholder: 例: ./user_token
+      placeholder: '例: ./user_token'
   tls:
     ca: CA を含むシークレット
     cert: クライアント証明書を含むシークレット
@@ -4958,14 +4958,14 @@ networkpolicy:
       label: 許可ポート
       port:
         label: ポート
-        placeholder: 例: 8080
+        placeholder: '例: 8080'
       protocol: プロトコル
     ipBlock:
       label: IP ブロック
       exceptions: 除外
       cidr:
         label: CIDR
-        placeholder: 例: 1.1.1.0/24
+        placeholder: '例: 1.1.1.0/24'
       addExcept: 除外を追加
       invalidCidr: "無効な CIDR"
       invalidExceptionCidrs: "無効な除外: "
@@ -7238,7 +7238,7 @@ validation:
   invalidCidr: "無効な CIDR です"
   invalidIP: "無効な IP です"
   k8s:
-    name: 小文字の英数字または '-' で構成され、英数字で始まり、英数字で終わる必要があります（例: 'my-name'、'123-abc'）。
+    name: "小文字の英数字または '-' で構成され、英数字で始まり、英数字で終わる必要があります（例: 'my-name'、'123-abc'）。"
     identifier:
       emptyLabel: '"{key}" のキーを空にすることはできません'
       emptyPrefix: '"{key}" のプレフィックスを空にすることはできません'
@@ -7297,7 +7297,7 @@ validation:
       missingApiGroup: 各リソース許可に対して API グループを指定する必要があります
       missingOneResource: 各リソース許可に対して少なくとも 1 つのリソース、非リソース URL、または API グループを指定する必要があります
       noResourceAndNonResource: 各ルールにはリソースまたは非リソース URL のいずれかを含めることができますが、両方は含められません
-  semanticVersion: バージョンは有効なバージョン番号またはセマンティックバージョニング制約（例: 2.x.x, < 1.0）である必要があります
+  semanticVersion: 'バージョンは有効なバージョン番号またはセマンティックバージョニング制約（例: 2.x.x, < 1.0）である必要があります'
   service:
     externalName:
       none: ExternalName サービスには外部名 (External Name) が必要です。
@@ -7319,10 +7319,10 @@ validation:
   setting:
     serverUrl:
       https: サーバー URL は https である必要があります。
-      localhost: サーバー URL が Rancher サーバーの内部用（例: localhost）の場合、ダウンストリームクラスターが Rancher と通信できない可能性があります。
+      localhost: 'サーバー URL が Rancher サーバーの内部用（例: localhost）の場合、ダウンストリームクラスターが Rancher と通信できない可能性があります。'
       trailingForwardSlash: サーバー URL の末尾にスラッシュを付けないでください。
       url: サーバー URL は URL 形式である必要があります。
-      awsStyleEndpoint: エンドポイント URL は有効なドメインベースである必要があり、プロトコル（例: https:// や http://）で始めることはできません
+      awsStyleEndpoint: 'エンドポイント URL は有効なドメインベースである必要があり、プロトコル（例: https:// や http://）で始めることはできません'
   genericUrl: フィールドは有効な URL である必要があります
   stringLength:
     between: '"{key}" は {min} から {max} {max, plural, =1 {文字} other {文字}} の間である必要があります'
@@ -7430,7 +7430,7 @@ workload:
       fromResource:
         key:
           label: キー
-          placeholder: '例: metadata.labels[''<KEY>'']'
+          placeholder: "例: metadata.labels['<KEY>']"
         name:
           label: 変数名
           placeholder: '例: FOO'
@@ -9065,7 +9065,7 @@ resourceQuota:
   custom: カスタム
   resourceIdentifier:
     placeholder: '例: configmaps'
-    tooltip: リソースの種類リストから「カスタム」を選択し、リソース識別子（例: requests.nvidia.com/gpu）を入力してカスタムリソースクォータを追加します。
+    tooltip: 'リソースの種類リストから「カスタム」を選択し、リソース識別子（例: requests.nvidia.com/gpu）を入力してカスタムリソースクォータを追加します。'
   configMaps: ConfigMap
   limitsCpu: CPU 制限
   limitsMemory: メモリ制限
@@ -9127,7 +9127,7 @@ customLinks:
     forums: フォーラム
     slack: Slack
     issues: 問題を報告
-    getStarted: はじめる
+    getStarted: クイックスタート
     commercialSupport: コマーシャルサポート
     appCo: SUSE アプリケーションコレクション
 
@@ -9141,7 +9141,7 @@ support:
     title: SUSE Rancher は世界クラスのサポートを提供します
     linksTitle: コミュニティサポート
     learnMore: SUSE Rancher サポートの詳細を確認
-    pricing: 価格についてはお問い合わせください
+    pricing: 価格・お見積りのご相談
   subscription:
     haveSupport: 既にサポートをご利用中ですか？
     addSubscription: サブスクリプション ID を追加
@@ -9164,16 +9164,16 @@ support:
   promos:
     one:
       title: 24時間365日のサポート
-      text: 厳密に定義された SLA を提供し、24 時間体制のサポートオプションを提供します。
+      text: 厳密に定義された SLA に基づき、24 時間体制のサポートオプションを提供します。
     two:
       title: 問題解決
-      text: 開発者が迅速に問題を解決できることを確信して、SUSE Rancher 製品を実行してください。
+      text: 開発者自らがトラブル解決を支援。確かな安心感を持って SUSE Rancher 製品を運用いただけます。
     three:
       title: トラブルシューティング
-      text: SUSE 製品、Kubernetes、Docker、または基盤インフラのいずれに関連する場合でも、問題の根本原因の解明に注力します。
+      text: SUSE 製品のみならず、Kubernetes、Docker、または基盤インフラのいずれに関連する場合でも、問題の根本原因の解明に全力を尽くします。
     four:
       title: 自由なイノベーション
-      text: 幅広い Kubernetes プロバイダー、OS、オープンソースソフトウェアとの認定された互換性を活用してください。
+      text: 幅広い Kubernetes プロバイダー、OS、オープンソースソフトウェアとの認定済の互換性による優位性をご活用いただけます。
 
 embedding:
   retry: 再試行
