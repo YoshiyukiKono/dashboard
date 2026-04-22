@@ -48,6 +48,7 @@ describe('User can update their preferences', () => {
     */
     const languages = {
       '[lang="en-us"]':   1,
+      '[lang="ja-jp"]': 3,
       '[lang="zh-hans"]': 2
     };
 
@@ -56,7 +57,7 @@ describe('User can update their preferences', () => {
     for (const [key, value] of Object.entries(languages)) {
       prefPage.languageDropdownMenu().toggle();
       prefPage.languageDropdownMenu().isOpened();
-      prefPage.languageDropdownMenu().getOptions().should('have.length', 2);
+      prefPage.languageDropdownMenu().getOptions().should('have.length', 3);
       prefPage.languageDropdownMenu().clickOption(value);
       prefPage.languageDropdownMenu().isClosed();
       prefPage.checkLangDomElement(key);
