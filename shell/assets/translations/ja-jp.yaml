@@ -8197,8 +8197,8 @@ typeLabel:
     }
   policy.poddisruptionbudget: |-
     {count, plural,
-      one { Pod 分断予算 (PDB) }
-      other { Pod 分断予算 (PDB) }
+      one { Pod Disruption Budget (停止状態の予算) }
+      other { Pod Disruption Budget (停止状態の予算) }
     }
   limitrange: |-
     {count, plural,
