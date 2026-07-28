@@ -2251,7 +2251,7 @@ cluster:
         label: Rancher {agent} Pod の退去を防止
         description: これにより、ノードの圧力、リソースの制約、またはスケジューラーのポリシーによって {agent} Pod が退去されないようにします。
         banner: この機能は現在、グローバル設定とは異なる設定で構成されています。下のチェックボックスをオンにすると、現在の設定がデフォルトのグローバル設定で上書きされます。
-        innerCheckbox: 優先度クラス (Priority Class) と ポッド中断予算 (PDB) にグローバル設定を適用する
+        innerCheckbox: 優先度クラス (Priority Class) と Pod 中断予算 (PDB) にグローバル設定を適用する
     banners:
       advanced: これらは高度な構成オプションです。通常はそのままにしておいてください。
       tolerations: 追加の Pod 容認 (Tolerations) が、Rancher によって適用されるデフォルトの容認に追加されます。
